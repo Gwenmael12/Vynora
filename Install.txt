@@ -1,0 +1,15 @@
+Vynora 1.2.1  •  Apple Silicon preview
+
+1. Install Spotify for Mac and sign in.
+2. Drag Vynora to Applications. Eject this disk image.
+3. Open Vynora from Applications and play a song in Spotify.
+4. Allow Spotify Automation so Vynora can read the track and cover.
+5. Click the music note in the menu bar for Settings or Quit.
+
+This build is ad hoc signed and has not been notarized by Apple.
+macOS may block it. If blocked, wait for a notarized build.
+
+The black desktop is optional. Turning Vynora off or quitting normally
+restores the previous image. Keep the original file available.
+To run at login, add Vynora under System Settings > General > Login Items.
+To uninstall, quit Vynora normally and move it to Trash.
