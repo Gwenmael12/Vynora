@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Vynora</title>
+        <sparkle:bundleIdentifier>app.vynora.mac</sparkle:bundleIdentifier>
+        <item>
+            <title>1.3.0</title>
+            <pubDate>Fri, 01 Jan 2027 00:50:18 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Gwenmael12/Vynora/releases/download/v1.3.0/Vynora-1.3.0-Apple-Silicon.zip" length="2898052" type="application/octet-stream" sparkle:edSignature="rTioHSbRENTY71EoxgXlKktVGQj14RT4lhziXIkihAtU/9nzSWAf+PfXoUPWQ9HLeBgZM6iGHIch8x4lh6uqAw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: HR3xzpA7i0hUD0ltBZutZfvuu8g2hnaFxNMr5I3mJ5NJbs0/EEqQyjTDxYqCuAtChdpjYSJSL2/KK81/cmguBQ==
+length: 1207
+-->

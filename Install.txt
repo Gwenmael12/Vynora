@@ -1,4 +1,4 @@
-Vynora 1.2.1  •  Apple Silicon preview
+Vynora 1.3.0  •  Apple Silicon preview
 
 1. Install Spotify for Mac and sign in.
 2. Drag Vynora to Applications. Eject this disk image.
@@ -13,3 +13,6 @@ The black desktop is optional. Turning Vynora off or quitting normally
 restores the previous image. Keep the original file available.
 To run at login, add Vynora under System Settings > General > Login Items.
 To uninstall, quit Vynora normally and move it to Trash.
+
+Quit version 1.2.1 before replacing it. In 1.3.0, open the music note menu
+and choose Software Updates to manage optional checks and installation.

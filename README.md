@@ -4,7 +4,7 @@
 
 A free live wallpaper for Spotify on Mac. Turn your desktop into a full-screen album cover with gentle motion, cinematic transitions and optional synchronized lyrics.
 
-**[Download Vynora for Apple Silicon](https://github.com/Gwenmael12/Vynora/releases/download/v1.2.1/Vynora-1.2.1-Apple-Silicon.dmg)** · [Release notes and checksum](https://github.com/Gwenmael12/Vynora/releases/tag/v1.2.1)
+**[Download Vynora for Apple Silicon](https://github.com/Gwenmael12/Vynora/releases/download/v1.3.0/Vynora-1.3.0-Apple-Silicon.dmg)** · [Release notes and checksum](https://github.com/Gwenmael12/Vynora/releases/tag/v1.3.0)
 
 **Public preview** · Requires an Apple Silicon Mac, macOS 15 or newer and Spotify for Mac. Tested on macOS 27. This build is ad hoc signed and has not been notarized by Apple. macOS may block it. If that happens, wait for a notarized build.
 
@@ -16,6 +16,12 @@ A free live wallpaper for Spotify on Mac. Turn your desktop into a full-screen a
 4. Open the music note in the menu bar to adjust artwork, lyrics and power settings.
 
 To start automatically, add Vynora under **System Settings → General → Login Items**. To put a shortcut on the desktop, make an alias in Finder.
+
+## Updating Vynora
+
+**Coming from 1.2.1?** Quit Vynora first. Open the new disk image, drag Vynora into Applications, choose Replace, eject the disk image and reopen the app.
+
+In 1.3.0, open the music note menu → **Software Updates**. Choose **Check for Updates…** or turn on **Check Automatically** for checks roughly every six hours while running. **Install Automatically** is optional. Checks contact GitHub. Sparkle verifies the signed feed and update package. Automatic installation and relaunch on a second Mac remain unverified.
 
 ## What’s included
 
