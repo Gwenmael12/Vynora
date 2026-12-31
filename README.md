@@ -4,7 +4,7 @@
 
 A free live wallpaper for Spotify on Mac. Turn your desktop into a full-screen album cover with gentle motion, cinematic transitions and optional synchronized lyrics.
 
-**[Download Vynora for Apple Silicon](../../releases/download/v1.2.1/Vynora-1.2.1-Apple-Silicon.dmg)** · [Release notes and checksum](../../releases/tag/v1.2.1)
+**[Download Vynora for Apple Silicon](https://github.com/Gwenmael12/Vynora/releases/download/v1.2.1/Vynora-1.2.1-Apple-Silicon.dmg)** · [Release notes and checksum](https://github.com/Gwenmael12/Vynora/releases/tag/v1.2.1)
 
 **Public preview** · Requires an Apple Silicon Mac, macOS 15 or newer and Spotify for Mac. Tested on macOS 27. This build is ad hoc signed and has not been notarized by Apple. macOS may block it. If that happens, wait for a notarized build.
 
