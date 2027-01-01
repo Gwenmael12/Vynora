@@ -1,18 +1,29 @@
-Vynora 1.3.0  •  Apple Silicon preview
+Vynora 2.0.0 · Free for Mac and Windows
 
-1. Install Spotify for Mac and sign in.
-2. Drag Vynora to Applications. Eject this disk image.
-3. Open Vynora from Applications and play a song in Spotify.
-4. Allow Spotify Automation so Vynora can read the track and cover.
-5. Click the music note in the menu bar for Settings or Quit.
+Compatibility and signing · The Mac app is ad hoc signed and has not been notarized by Apple. The Windows installers have no verified publisher signature. If your device blocks installation, wait for a publisher-signed build. Testing covered Apple Silicon and Intel under Rosetta. Physical Intel Macs and Windows PCs still need validation. Apple Music playback was tested with a local track.
 
-This build is ad hoc signed and has not been notarized by Apple.
-macOS may block it. If blocked, wait for a notarized build.
+Your first song
 
-The black desktop is optional. Turning Vynora off or quitting normally
-restores the previous image. Keep the original file available.
-To run at login, add Vynora under System Settings > General > Login Items.
-To uninstall, quit Vynora normally and move it to Trash.
+Mac · Quit an older copy from the music note menu. Drag Vynora into Applications, eject the disk image and open Vynora. Allow Automation for your chosen music player. Use the music note menu to reopen settings or check for updates.
 
-Quit version 1.2.1 before replacing it. In 1.3.0, open the music note menu
-and choose Software Updates to manage optional checks and installation.
+Windows · Open the installer for your processor and confirm installation for your account. Open Vynora from Start or the tray. Check for updates in Privacy & About.
+
+Both · Play a track in the Spotify or Apple Music desktop app. Choose Automatic in General if you switch between them. To keep one player in control, select it by name. Give a second display a clean artwork-only view or turn Vynora off for that display.
+
+Troubleshooting
+
+- No cover — Open Privacy & About → Check now. Confirm that wallpaper is enabled and at least one display is active. On Mac, check Privacy & Security → Automation. On Windows, check that the player supplies artwork to Windows media controls. If Explorer hides the desktop layer, try full-screen preview.
+- Missing lyrics — Allow online lyrics or choose a timed LRC file. Check that the display shows the full layout, lyrics are visible and Cinema mode is off. Some songs have no synced match. Online lyrics sends the title, artist, album and duration to LRCLIB.
+- A video stops on battery — Local loops can pause to save power. Reconnect power and check motion settings. Vynora uses local video files you choose.
+- Desktop items stay hidden — Reopen Vynora, restore desktop visibility in General and quit normally. Keep the original wallpaper file available. On Windows you can also right-click the desktop and use View → Show desktop icons.
+- Still stuck — Save the report from Check now. Review it before sharing. Add what you expected, what happened and whether the issue repeats. Nothing is sent automatically.
+
+Remove Vynora
+
+On Mac, disable launch at login, quit from the music note menu and move Vynora to Trash. On Windows, use Settings → Apps → Installed apps → Vynora → Uninstall. Local preferences and saved covers can remain after removal.
+
+Privacy and updates
+
+Vynora reads player metadata. Spotify artwork loads over HTTPS. Online lyrics sends track title, artist, album and duration to LRCLIB. The gallery stays on your device. Optional update checks contact GitHub. There is no Vynora account, audio capture or analytics.
+
+This repository hosts downloads and documentation only. Vynora is independent of Spotify and Apple.

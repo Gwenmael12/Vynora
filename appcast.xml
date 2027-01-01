@@ -5,16 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Vynora</title>
         <sparkle:bundleIdentifier>app.vynora.mac</sparkle:bundleIdentifier>
         <item>
-            <title>1.3.0</title>
-            <pubDate>Fri, 01 Jan 2027 00:50:18 +0100</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <title>2.0.0</title>
+            <pubDate>Fri, 01 Jan 2027 18:00:13 +0100</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Gwenmael12/Vynora/releases/download/v1.3.0/Vynora-1.3.0-Apple-Silicon.zip" length="2898052" type="application/octet-stream" sparkle:edSignature="rTioHSbRENTY71EoxgXlKktVGQj14RT4lhziXIkihAtU/9nzSWAf+PfXoUPWQ9HLeBgZM6iGHIch8x4lh6uqAw=="></enclosure>
+            <description><![CDATA[<h2>Your music across every display</h2>
+<p>Choose Automatic in General to follow Spotify and Apple Music, or stay with one player. Set each display to show the full scene, artwork alone or your usual desktop.</p>
+<p>Artwork loads in the background. Vynora keeps the previous scene during DJ breaks and restores your original wallpaper when you quit.</p>
+<p>Missing lyrics? Open Privacy &amp; About and run the health check. The report stays on your device.</p>
+]]></description>
+            <enclosure url="https://github.com/Gwenmael12/Vynora/releases/download/v2.0.0/Vynora-2.0.0-Universal.zip" length="3403642" type="application/octet-stream" sparkle:edSignature="4qRfJlCsX/N7PqyuHW9AqyMR16tk3XMOAtUE/VjnezZfNNmzVupUDRAGKAxpy0M4+zAaBzQENckkxfWNnvCRBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HR3xzpA7i0hUD0ltBZutZfvuu8g2hnaFxNMr5I3mJ5NJbs0/EEqQyjTDxYqCuAtChdpjYSJSL2/KK81/cmguBQ==
-length: 1207
+edSignature: mdWXzpn7RExqFR0f0FgLYcNu9KW24Gc53H8pl+swx6QqTcil8saQRpJGIY0yAZ0ABbbbHw+/uJRqJK1gOJ4ADQ==
+length: 1638
 -->
