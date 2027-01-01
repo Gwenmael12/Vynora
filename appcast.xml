@@ -5,20 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Vynora</title>
         <sparkle:bundleIdentifier>app.vynora.mac</sparkle:bundleIdentifier>
         <item>
-            <title>2.0.0</title>
-            <pubDate>Fri, 01 Jan 2027 18:00:13 +0100</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <title>2.0.1</title>
+            <pubDate>Fri, 01 Jan 2027 20:12:10 +0100</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Your music across every display</h2>
-<p>Choose Automatic in General to follow Spotify and Apple Music, or stay with one player. Set each display to show the full scene, artwork alone or your usual desktop.</p>
-<p>Artwork loads in the background. Vynora keeps the previous scene during DJ breaks and restores your original wallpaper when you quit.</p>
-<p>Missing lyrics? Open Privacy &amp; About and run the health check. The report stays on your device.</p>
+            <description><![CDATA[<h2>What’s New in Vynora 2.0.1</h2>
+<p>After updating, open Vynora to see the highlights and where to find them. The window appears once per version.</p>
+<p>To revisit the notes, open Settings → Privacy &amp; About → What’s New. New users still go straight to setup.</p>
 ]]></description>
-            <enclosure url="https://github.com/Gwenmael12/Vynora/releases/download/v2.0.0/Vynora-2.0.0-Universal.zip" length="3403642" type="application/octet-stream" sparkle:edSignature="4qRfJlCsX/N7PqyuHW9AqyMR16tk3XMOAtUE/VjnezZfNNmzVupUDRAGKAxpy0M4+zAaBzQENckkxfWNnvCRBg=="></enclosure>
+            <enclosure url="https://github.com/Gwenmael12/Vynora/releases/download/v2.0.1/Vynora-2.0.1-Universal.zip" length="3428048" type="application/octet-stream" sparkle:edSignature="Y35u2ZyJEdRDYCrZ24mGsZUBRVW7zq1ErAScZXCuLAJBXtKlB7yjf1v4tfFaztYcZEfopTPpGv1wp1U7tQw4Ag=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mdWXzpn7RExqFR0f0FgLYcNu9KW24Gc53H8pl+swx6QqTcil8saQRpJGIY0yAZ0ABbbbHw+/uJRqJK1gOJ4ADQ==
-length: 1638
+edSignature: ltHbO8+Bsdx8XWu/RFGGLkEyW3Vnv/WFsMixRKJR5Wp5VEgbWfc+hhhc8AQ7ERbpB8McfUAV7qMTPUX0WJmaAA==
+length: 1455
 -->
